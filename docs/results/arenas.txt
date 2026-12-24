@@ -1,0 +1,6 @@
+scene [ 0, 'play', 'Hit the three plates', 50, 80748, 1208, 36, 0 ]
+scene [ 1, 'play', 'Recover the metro key', 52, 79666, 1004, 38, 0 ]
+scene [ 2, 'play', 'Tag the radio shipment', 53, 87730, 1672, 37, 0 ]
+scene [ 3, 'play', 'Upload the recording', 47, 62458, 835, 31, 0 ]
+scene [ 4, 'play', 'Cut the west repeater', 57, 80280, 1135, 39, 0 ]
+mission finale, sidearm and result passed

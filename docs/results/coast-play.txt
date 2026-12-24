@@ -1,0 +1,3 @@
+Live frame, field, audio and buttons [ true, 44, -142.7, 15 ]
+Bike mount/dismount, shoot, reload, chart, pin, patrol and weather choices, travel and relay restore [ 1, 125, 100, 1 ]
+Photo view, return, reload and progression passed

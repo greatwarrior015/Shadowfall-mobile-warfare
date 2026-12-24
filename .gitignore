@@ -1,0 +1,15 @@
+/build/
+/.gradle/
+/.idea/
+/local.properties
+/node_modules/
+*.db
+*.db-shm
+*.db-wal
+*.p12
+*.keystore
+*.jks
+*.pem
+.env*
+*.pyc
+__pycache__/

@@ -1,0 +1,2 @@
+LOD and stats [ 6600, 1716, 63, 96276, 0 ]
+Animated player rigs and firing display passed

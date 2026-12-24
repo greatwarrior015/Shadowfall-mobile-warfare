@@ -1,0 +1,34 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+android {
+    namespace 'lab.aistudio.frostline'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'lab.aistudio.frostline'
+        minSdk 26
+        targetSdk 35
+        versionCode 8
+        versionName '7.0'
+    }
+    sourceSets {
+        main {
+            manifest.srcFile 'src/main/AndroidManifest.xml'
+            java.srcDirs = ['native']
+            res.srcDirs = ['native/res']
+            assets.srcDirs = ['native/assets','build/web-assets']
+        }
+    }
+    androidResources {
+        noCompress += ['ogg','mp4']
+    }
+    buildTypes {
+        release { debuggable false }
+    }
+}
+
+tasks.register('packWeb', Sync) {
+    from 'web'
+    into layout.buildDirectory.dir('web-assets/web')
+}
+tasks.named('preBuild').configure { dependsOn 'packWeb' }

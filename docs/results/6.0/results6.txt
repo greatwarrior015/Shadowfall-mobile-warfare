@@ -1,0 +1,14 @@
+7 load, fire and reload tests passed
+Sprint, slide, crouch, prone and mantle passed
+Match scoring, respawn, FFA, capture, plant, defuse, detonation, side swap and elimination passed
+Chapter 1 checkpoint, resume, extraction passed
+Chapter 2 checkpoint, resume, extraction passed
+Chapter 3 checkpoint, resume, extraction passed
+Chapter 4 checkpoint, resume, extraction passed
+Chapter 5 checkpoint, resume, extraction passed
+Chapter 6 checkpoint, resume, extraction passed
+Desert Outpost full AI clock, total kills 3 shot events 264
+Urban Crisis full AI clock, total kills 3 shot events 165
+Black Harbor full AI clock, total kills 4 shot events 195
+Frozen Frontier full AI clock, total kills 2 shot events 287
+Operation Nightfall full AI clock, total kills 2 shot events 261

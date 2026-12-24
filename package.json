@@ -1,0 +1,1 @@
+{"name":"shadowfall-operations","private":true,"version":"7.0.0","engines":{"node":">=24"},"scripts":{"start":"node tools/start.cjs","test":"node tests/physics.cjs && node tests/modes.cjs && node tests/world.cjs && node tests/paths.cjs && node tests/online.cjs"},"dependencies":{"faye-websocket":"0.11.4"},"devDependencies":{"playwright":"1.62.1"}}

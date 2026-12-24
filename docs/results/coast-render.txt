@@ -1,0 +1,15 @@
+Captured main
+[ 'play', true, '' ]
+[ 0, 72, 176198, 19, -1.21767005829766 ]
+Captured swim2
+[ 0, 109, 202800, 19, 259.59780246913584 ]
+Captured peak2
+[ 0, 131, 249812, 19, 39 ]
+Captured light2
+[ 0, 43, 155798, 19, 3 ]
+Captured sky
+[ 0, 123, 219932, 19, 38.94487524032593 ]
+Captured final2
+[ 0, 84, 190176, 21, 3 ]
+Captured rain
+Captured chart

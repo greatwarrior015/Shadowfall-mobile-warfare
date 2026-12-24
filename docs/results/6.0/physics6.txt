@@ -1,0 +1,5 @@
+Desert Outpost 114 248 faces + 8000 steps [ { x: -12, z: 0 }, { x: 0, z: 0 }, { x: 12, z: 0 } ]
+Urban Crisis 133 278 faces + 8000 steps [ { x: -12, z: 0 }, { x: 0, z: 0 }, { x: 12, z: 0 } ]
+Black Harbor 91 219 faces + 8000 steps [ { x: -12, z: 1 }, { x: 0, z: 0 }, { x: 12, z: -1 } ]
+Frozen Frontier 88 190 faces + 8000 steps [ { x: -12, z: 0 }, { x: 0, z: 0 }, { x: 12, z: 0 } ]
+Operation Nightfall 120 252 faces + 8000 steps [ { x: -12, z: 0 }, { x: 0, z: 0 }, { x: 12, z: 0 } ]

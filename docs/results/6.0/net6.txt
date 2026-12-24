@@ -1,0 +1,2 @@
+Server head hit at range, score broadcast and respawn passed
+Two network clients, password rejection, authority, ammo, shot replication, disconnect and authenticated reconnect passed

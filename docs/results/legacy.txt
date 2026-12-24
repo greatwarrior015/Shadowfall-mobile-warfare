@@ -1,0 +1,50 @@
+Vega landing path 238
+Kestrel mine path 836
+Radiant arrays path 800
+North spillway path 678
+Rime station path 1324
+Black ice depot path 1288
+Crown citadel path 1202
+Rescue pad path 1780
+Scout cache path 760
+Capacitor vault path 1090
+Medical shelter path 1504
+Orion wreck path 2218
+Cryo refinery path 1192
+Echo observatory path 2242
+at -61.0 212.0 hp 100.0 left 5 loot 0 train false
+stage 0 at 0.0 kills 0
+stage 1 at 34.699814 kills 6
+at -286.6 263.4 hp 100.0 left 5 loot 1 train false
+stage 2 at 85.13238 kills 13
+at 37.1 450.0 hp 100.0 left 5 loot 1 train false
+at 394.0 446.5 hp 100.0 left 0 loot 3 train false
+stage 3 at 181.57649 kills 20
+at 0.0 36.3 hp 54.0 left 0 loot 3 train true
+stage 4 at 255.62564 kills 33
+stage 5 at 293.18332 kills 41
+at -261.6 984.0 hp 100.0 left 7 loot 3 train false
+at 212.0 998.1 hp 100.0 left 0 loot 3 train false
+stage 6 at 386.6605 kills 53
+at 0.0 1045.5 hp 100.0 left 4 loot 7 train false
+stage 7 at 437.0815 kills 62
+at 450.0 1240.5 hp 100.0 left 0 loot 7 train false
+end 5 487.53586 seconds 68 kills 449.9999,1331.3059 hp 100.0 left 0
+All endings, support timers, wrecks and checkpoint recovery OK
+Last light enemies 9 wave check true
+Buried voices enemies 3 wave check true
+Black mirrors enemies 12 wave check true
+Cut the line enemies 15 wave check true
+Winter signal enemies 15 wave check true
+Ashfall enemies 9 wave check true
+Afterimage enemies 5 wave check true
+The night watch enemies 22 wave check true
+Eight Last Watch objectives and three ship volleys passed
+Shard guards, overdrive unlock, fast travel, train defeat and retry OK
+Solid wall approaches 475, 14 beacon tests, 7 train cargo boxes, 21600 swept movements and all spawns passed
+Rift travel time, impact damage and charge retention passed
+Wreck 0 exterior probes 627 pickup positions 58
+Wreck 1 exterior probes 363 pickup positions 94
+Wreck 2 exterior probes 168 pickup positions 96
+Launch, eight mission and train cutscenes, skips, replays, all eight contracts, zoom, pan and marker selection passed
+Recenter, train orientation and marker range passed for 48 car and screen combinations

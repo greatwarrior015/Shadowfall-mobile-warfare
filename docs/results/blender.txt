@@ -1,0 +1,14 @@
+gun0 27398 vertices 16256 triangles
+gun1 26774 vertices 15824 triangles
+gun2 28574 vertices 16904 triangles
+gun3 26538 vertices 15772 triangles
+gun4 25686 vertices 15304 triangles
+gun5 27566 vertices 16352 triangles
+gun6 3420 vertices 1984 triangles
+paddle 10512 vertices 5648 triangles
+bike 12828 vertices 7232 triangles
+soldier 21720 vertices 11364 triangles
+soldierFar 3692 vertices 1716 triangles
+Blender 4.3.2
+
+Blender quit

@@ -1,0 +1,49 @@
+> shadowfall-operations@7.0.0 test
+> node tests/physics.cjs && node tests/modes.cjs && node tests/world.cjs && node tests/paths.cjs && node tests/online.cjs
+
+Desert Outpost 114 248 faces + 8000 steps [ { x: -12, z: 0 }, { x: 0, z: 0 }, { x: 12, z: 0 } ]
+Urban Crisis 133 278 faces + 8000 steps [ { x: -12, z: 0 }, { x: 0, z: 0 }, { x: 12, z: 0 } ]
+Black Harbor 91 219 faces + 8000 steps [ { x: -12, z: 1 }, { x: 0, z: 0 }, { x: 12, z: -1 } ]
+Frozen Frontier 88 190 faces + 8000 steps [ { x: -12, z: 0 }, { x: 0, z: 0 }, { x: 12, z: 0 } ]
+Operation Nightfall 120 252 faces + 8000 steps [ { x: -12, z: 0 }, { x: 0, z: 0 }, { x: 12, z: 0 } ]
+7 load, fire and reload tests passed
+Sprint, slide, crouch, prone and mantle passed
+Match scoring, respawn, FFA, capture, plant, defuse, detonation, side swap and elimination passed
+Chapter 1 checkpoint, resume, extraction passed
+Chapter 2 checkpoint, resume, extraction passed
+Chapter 3 checkpoint, resume, extraction passed
+Chapter 4 checkpoint, resume, extraction passed
+Chapter 5 checkpoint, resume, extraction passed
+Chapter 6 checkpoint, resume, extraction passed
+Desert Outpost full AI clock, total kills 3 shot events 251
+Urban Crisis full AI clock, total kills 4 shot events 209
+Black Harbor full AI clock, total kills 5 shot events 265
+Frozen Frontier full AI clock, total kills 4 shot events 304
+Operation Nightfall full AI clock, total kills 4 shot events 260
+Island 5770 trees, 1544 boulders, 29 houses, 5 towers
+All links 4095 4095
+House entrances clear
+Tower landings clear
+10538 approach and ray pairs
+26,400 random moves with support checks
+Bridge crossed by bike, acceleration and dismount
+Water entry, floating and swimming
+Throwable and blast
+Patrol fire 119 deaths 5
+Highest land 259.5799865722656
+Gullwatch route 52 m, centre offset 2.2 m
+Old Landing route 208 m, centre offset 3.2 m
+Crown Bridge route 468 m, centre offset 4.1 m
+Wick Ferry route 1996 m, centre offset 3.2 m
+Abbey Point route 1496 m, centre offset 2.2 m
+Copper Mill route 1976 m, centre offset 2.0 m
+North Array route 1364 m, centre offset 3.2 m
+Hearthstead route 2440 m, centre offset 3.2 m
+Sable Fort route 852 m, centre offset 2.0 m
+White Pass route 1536 m, centre offset 4.5 m
+East Peak route 1784 m, centre offset 2.0 m
+Raven Wood route 476 m, centre offset 4.1 m
+Summit route 1576 m, centre offset 0.0 m
+Traversed 16224 metres including repeat segments. Highest reachable ground 259.6 m
+Server head hit at range, score broadcast and respawn passed
+Two network clients, password rejection, authority, ammo, shot replication, disconnect and authenticated reconnect passed

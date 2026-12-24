@@ -1,0 +1,93 @@
+Vega landing path 238
+Kestrel mine path 836
+Radiant arrays path 800
+North spillway path 678
+Rime station path 1324
+Black ice depot path 1288
+Crown citadel path 1202
+Rescue pad path 1780
+Scout cache path 760
+Capacitor vault path 1090
+Medical shelter path 1504
+Orion wreck path 2218
+Cryo refinery path 1192
+Echo observatory path 2242
+at -61.0 212.0 hp 100.0 left 5 loot 0 train false
+stage 0 at 0.0 kills 0
+stage 1 at 34.699814 kills 6
+at -289.8 263.9 hp 100.0 left 5 loot 1 train false
+stage 2 at 85.19904 kills 13
+at 36.3 450.0 hp 100.0 left 5 loot 1 train false
+at 394.0 447.7 hp 100.0 left 0 loot 3 train false
+stage 3 at 181.67651 kills 20
+at 0.0 28.0 hp 69.0 left 0 loot 3 train true
+stage 4 at 256.69223 kills 36
+stage 5 at 294.3497 kills 45
+at -279.4 984.0 hp 100.0 left 7 loot 3 train false
+at 309.7 972.0 hp 100.0 left 1 loot 3 train false
+stage 6 at 397.29123 kills 60
+at 48.5 968.0 hp 100.0 left 4 loot 7 train false
+stage 7 at 448.9786 kills 69
+at 364.7 1198.0 hp 100.0 left 3 loot 7 train false
+end 5 498.8331 seconds 75 kills 449.99994,1331.377 hp 100.0 left 0
+All endings, support timers, wrecks and checkpoint recovery OK
+Last light enemies 9 wave check true
+Buried voices enemies 3 wave check true
+Black mirrors enemies 12 wave check true
+Cut the line enemies 15 wave check true
+Winter signal enemies 15 wave check true
+Ashfall enemies 9 wave check true
+Afterimage enemies 5 wave check true
+The night watch enemies 22 wave check true
+Eight Last Watch objectives and three ship volleys passed
+Shard guards, overdrive unlock, fast travel, train defeat and retry OK
+Solid wall approaches 346, 14 beacon tests, 7 train cargo boxes, 21600 swept movements and all spawns passed
+Rift travel time, impact damage and charge retention passed
+Menus, controls, map, two-finger input, support, arsenal, decoy and free roam passed at six aspect sizes
+Recenter, train orientation and marker range passed for 48 car and screen combinations
+Launch, eight mission and train cutscenes, skips, replays, all eight contracts, zoom, pan and marker selection passed
+c0.mp4 198 8.250000 OK
+c1.mp4 198 8.250000 OK
+c2.mp4 198 8.250000 OK
+c3.mp4 198 8.250000 OK
+c4.mp4 198 8.250000 OK
+c5.mp4 198 8.250000 OK
+c6.mp4 198 8.250000 OK
+c7.mp4 198 8.250000 OK
+c8.mp4 198 8.250000 OK
+c9.mp4 135 5.625000 OK
+c10.mp4 132 5.500000 OK
+c11.mp4 132 5.500000 OK
+c12.mp4 132 5.500000 OK
+c13.mp4 132 5.500000 OK
+c14.mp4 132 5.500000 OK
+c15.mp4 132 5.500000 OK
+c16.mp4 132 5.500000 OK
+c17.mp4 132 5.500000 OK
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Number of signers: 1
+package: name='lab.aistudio.frostline' versionCode='6' versionName='5.1' platformBuildVersionName='10.0.0' compileSdkVersion='29' compileSdkVersionCodename='10.0.0'
+sdkVersion:'26'
+targetSdkVersion:'35'
+application-label:'Frostline'
+application-icon-160:'res/drawable/icon.png'
+application: label='Frostline' icon='res/drawable/icon.png'
+launchable-activity: name='lab.aistudio.frostline.Flight'  label='' icon=''
+feature-group: label=''
+  uses-gl-es: '0x30000'
+  uses-feature: name='android.hardware.faketouch'
+Assets and alignment passed. 88531770 643d6e6767960d9b2fb108a4d7acffe8d05afe4f7199aa9c8432efa9cf409444
+68 assets checked, including all 26 audio clips, 18 movies and 13 Blender meshes
+Signer #1 certificate DN: CN=Frostline
+Signer #1 certificate SHA-256 digest: a0df671b8c7da7cd51cfd27a8efd314437f9255c493919a700204120cad923fa
+Signer #1 certificate SHA-1 digest: 7f12b94a1de48c4784f8f1cedd63f01cf20d8b5a
+Signer #1 certificate MD5 digest: aee06524c407e113c185a2ba28dc3e2f
+package: lab.aistudio.frostline
+sdkVersion:'26'
+targetSdkVersion:'35'
+launchable-activity: name='lab.aistudio.frostline.Flight'  label='' icon=''
+  uses-gl-es: '0x30000'
+supports-screens: 'small' 'normal' 'large' 'xlarge'

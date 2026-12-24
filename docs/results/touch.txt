@@ -1,0 +1,4 @@
+4 fingers [ 4, 1, true, 0.11835637028571427, 0, 4.98 ]
+Release and reload [ 25.379846441594808, 5, 1.8866666666666667, 0, false ]
+Touch, match end, and XP persistence passed
+[]
