@@ -1,3 +1,109 @@
+# SHADOWFALL: MOBILE WARFARE
+
+### Android-first tactical FPS | Vesper Coast 7.0
+
+![Main Menu](screenshots/main-menu.jpg)
+
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Web-green)
+![License](https://img.shields.io/badge/License-MIT-blue)
+![Status](https://img.shields.io/badge/Status-Prototype-orange)
+![Version](https://img.shields.io/badge/Source-7.0-blue)
+
+## About the Project
+
+Shadowfall: Mobile Warfare is an independent,
+open-source tactical first-person shooter
+project designed for Android and web browsers.
+
+The project explores mobile FPS gameplay,
+interactive 3D environments, combat simulation,
+AI opponents, campaign missions and networking.
+
+## Downloads
+
+[Download Android APK from GitHub Releases](https://github.com/greatwarrior015/Shadowfall-mobile-warfare/releases)
+
+## Features
+
+- Six story campaign missions
+- Five combat arenas
+- Vesper Coast open-world exploration
+- Offline bot matches
+- Four bot match rules
+- Weapon training and practice range
+- Optional server-based multiplayer
+- Customizable mobile touch controls
+- Keyboard and mouse support
+- Adjustable graphics and audio settings
+- Legacy Frostline campaign
+- Local player profiles
+
+## Gameplay Screenshots
+
+### Campaign Introduction
+
+![Campaign](screenshots/campaign-intro.jpg)
+
+### Training and Gameplay
+
+![Training](screenshots/training.jpg)
+
+### Combat System
+
+![Combat](screenshots/combat.jpg)
+
+### Damage Feedback
+
+![Damage Feedback](screenshots/combat-damage.jpg)
+
+## Technical Architecture
+
+- Java and Android WebView
+- JavaScript and Three.js
+- WebGL rendering
+- Node.js server
+- WebSocket networking
+- Gradle build configuration
+
+## Documentation
+
+- [Android Build Guide](docs/Android.md)
+- [Architecture](docs/Architecture.md)
+- [Game Design](docs/Design.md)
+- [Networking](docs/Network.md)
+- [Testing](docs/Testing.md)
+- [Known Limitations](docs/Limitations.md)
+- [Art Sources](docs/Art-sources.md)
+- [Vesper Coast Guide](docs/Vesper-Coast.md)
+
+## Contributing
+
+Bug reports, performance feedback, documentation
+improvements and code contributions are welcome.
+
+[Report an Issue](https://github.com/greatwarrior015/Shadowfall-mobile-warfare/issues)
+
+## Development Status
+
+This project is an early playable prototype
+and release candidate, not a finished AAA game.
+Features may contain bugs or limitations.
+
+## Developer
+
+**Rudra Dutta**
+
+GitHub: [@greatwarrior015](https://github.com/greatwarrior015)
+
+## License
+
+See the [LICENSE](LICENSE) file.
+Third-party assets may have separate licenses.
+
+---
+
+# Detailed Game Documentation
+
 # Shadowfall • Mobile Warfare 7.0  /  Vesper Coast
 
 An Android-first tactical FPS and a retained native Frostline campaign. This is an independent release candidate for playtesting. Vesper Coast, all six Shadowfall missions, five arenas, the practice range, four bot match rules and the original Frostline mode work without an online account. The separate web edition runs Shadowfall. The Android package also contains the older Java game and its movie library.
