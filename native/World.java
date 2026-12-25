@@ -3,6 +3,7 @@ import java.nio.*;
 import java.util.*;
 import static java.lang.Math.*;
 import static lab.aistudio.frostline.Run.*;
+import static lab.aistudio.frostline.Run.clamp;
 class World {
  Shine shine=new Shine();
  Rail rail=new Rail();

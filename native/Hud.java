@@ -4,6 +4,7 @@ import android.view.*;
 import java.util.*;
 import static java.lang.Math.*;
 import static lab.aistudio.frostline.Run.*;
+import static lab.aistudio.frostline.Run.clamp;
 class Hud extends View {
  final Flight app;final Run g;final Fleet f;
  final Bitmap key,story,atlas;

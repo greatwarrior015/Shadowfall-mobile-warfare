@@ -2,6 +2,7 @@ package lab.aistudio.frostline;
 import java.util.*;
 import static java.lang.Math.*;
 import static lab.aistudio.frostline.Run.*;
+import static lab.aistudio.frostline.Run.clamp;
 
 final class Fleet {
  static final String[] guns={"ION","VOLTA","HELIOS","BOREAL","RIFT"};

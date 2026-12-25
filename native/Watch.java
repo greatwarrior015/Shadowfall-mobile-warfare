@@ -1,5 +1,6 @@
 package lab.aistudio.frostline;
 import static lab.aistudio.frostline.Run.*;
+import static lab.aistudio.frostline.Run.clamp;
 import static java.lang.Math.*;
 /** Optional post-evacuation contracts. Only cleared sites survive a restart. */
 final class Watch {

@@ -2,6 +2,7 @@ package lab.aistudio.frostline;
 import java.util.*;
 import static java.lang.Math.*;
 import static lab.aistudio.frostline.Run.*;
+import static lab.aistudio.frostline.Run.clamp;
 class Mesh {
  float[] data=new float[8192];int n;float tx,ty,tz,cs=1,sn,scale=1,tint=1;
  static final int iron=0x333e4b,edge=0x68798a,dark=0x141b26,white=0xbcc3c3,rust=0xc66832,cyan=0x156faff,red=0x1ff3010,gold=0x1ffbe58;

@@ -1,6 +1,7 @@
 package lab.aistudio.frostline;
 import static lab.aistudio.frostline.Mesh.*;
 import static lab.aistudio.frostline.Run.*;
+import static lab.aistudio.frostline.Run.clamp;
 import static java.lang.Math.*;
 class Rail {
  int deck,count;

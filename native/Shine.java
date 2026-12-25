@@ -1,5 +1,6 @@
 package lab.aistudio.frostline;
 import static lab.aistudio.frostline.Run.*;
+import static lab.aistudio.frostline.Run.clamp;
 import static java.lang.Math.*;
 import java.util.Arrays;
 final class Shine {

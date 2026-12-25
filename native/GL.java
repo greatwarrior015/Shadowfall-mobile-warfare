@@ -7,6 +7,7 @@ import java.nio.*;
 import java.util.*;
 import static android.opengl.GLES20.*;
 import static lab.aistudio.frostline.Run.*;
+import static lab.aistudio.frostline.Run.clamp;
 import static java.lang.Math.*;
 final class GL implements GLSurfaceView.Renderer, World.GPU, Shine.Output {
  final Flight app;final Run g;World w=new World();
